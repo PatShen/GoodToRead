@@ -1,0 +1,2 @@
+# GoodToRead
+Good to read.
