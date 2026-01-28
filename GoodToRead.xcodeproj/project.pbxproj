@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		5FA1378D2F2A5B7C00CDAC62 /* EPUBKit in Frameworks */ = {isa = PBXBuildFile; productRef = 5FA1378C2F2A5B7C00CDAC62 /* EPUBKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		5FC0EDCD2F2268B100D2631C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5FA1378D2F2A5B7C00CDAC62 /* EPUBKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +117,7 @@
 			);
 			name = GoodToRead;
 			packageProductDependencies = (
+				5FA1378C2F2A5B7C00CDAC62 /* EPUBKit */,
 			);
 			productName = GoodToRead;
 			productReference = 5FC0EDBF2F2268B100D2631C /* GoodToRead.app */;
@@ -195,6 +201,9 @@
 			);
 			mainGroup = 5FC0EDB62F2268B100D2631C;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				5FA1378B2F2A5B7C00CDAC62 /* XCRemoteSwiftPackageReference "EPUBKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 5FC0EDC02F2268B100D2631C /* Products */;
 			projectDirPath = "";
@@ -580,6 +589,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		5FA1378B2F2A5B7C00CDAC62 /* XCRemoteSwiftPackageReference "EPUBKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/witekbobrowski/EPUBKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.5.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5FA1378C2F2A5B7C00CDAC62 /* EPUBKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5FA1378B2F2A5B7C00CDAC62 /* XCRemoteSwiftPackageReference "EPUBKit" */;
+			productName = EPUBKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 5FC0EDB72F2268B100D2631C /* Project object */;
 }
